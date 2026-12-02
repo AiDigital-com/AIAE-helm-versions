@@ -1,8 +1,8 @@
 image:
-  tag: "1.0.0-snapshot-b9e13c192393"
+  tag: "1.0.0-snapshot-e8df60e39f15"
   pullPolicy: IfNotPresent
 liquibase:
   image:
-    tag: "liquibase-1.0.0-snapshot-b9e13c192393"
+    tag: "liquibase-1.0.0-snapshot-e8df60e39f15"
     pullPolicy: IfNotPresent
-deploymentRevision: b9e13c192393640a9c11102bbefb5c01f411cf96-46710661965-1
+deploymentRevision: e8df60e39f15b9d9afb17c65269562d74d0d52d5-46913928299-1
