@@ -1,0 +1,14 @@
+# Image tag for aiae-screenshot-builder-api. Written by the application
+# repository's deployment workflow; do not edit by hand.
+#
+# BOOTSTRAP PLACEHOLDER: no image has been published yet. The first successful
+# DEV workflow run replaces every value here with the real immutable tag. The
+# child Application on AIAE-helm/dev stays enabled=false until then, so Argo CD
+# never attempts to pull this placeholder tag.
+#
+# One image: migrations run inside it (the entrypoint applies Alembic when
+# DATABASE_URL is set), so there is no separate migration image to pin.
+image:
+  tag: "1.0.0-snapshot-placeholder"
+  pullPolicy: IfNotPresent
+deploymentRevision: "bootstrap-placeholder"
