@@ -1,0 +1,4 @@
+image:
+  tag: "1.0.0-snapshot-b458575f6398"
+  pullPolicy: IfNotPresent
+deploymentRevision: b458575f6398c64ba18af7f4b5670bd293ffa4f4-48325300075-2
