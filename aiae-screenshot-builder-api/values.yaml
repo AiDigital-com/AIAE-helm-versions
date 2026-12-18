@@ -1,4 +1,4 @@
 image:
-  tag: "1.0.0-snapshot-ed29945fbe04"
+  tag: "1.0.0-snapshot-2d0ff7c7bb81"
   pullPolicy: IfNotPresent
-deploymentRevision: ed29945fbe049e554ab17e4b81f8bb315a9ac051-50266822677-1
+deploymentRevision: 2d0ff7c7bb811841adab96c2c13469b26ebab6ab-50279294879-1
