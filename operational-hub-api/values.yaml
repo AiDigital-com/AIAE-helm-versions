@@ -1,12 +1,12 @@
 image:
-  tag: "1.0.0-snapshot-5e65d79d6b37"
+  tag: "1.0.0-snapshot-82b48f2d27db"
   pullPolicy: IfNotPresent
 liquibase:
   image:
-    tag: "liquibase-1.0.0-snapshot-5e65d79d6b37"
+    tag: "liquibase-1.0.0-snapshot-82b48f2d27db"
     pullPolicy: IfNotPresent
-deploymentRevision: 5e65d79d6b37e152f2d67fa2f80f24d5e4caa4d7-50830005982-1
+deploymentRevision: 82b48f2d27dbb4bc6d1c046b0cc8bdd3798de8c6-50857449473-1
 mcp:
   image:
-    tag: mcp-1.0.0-snapshot-5e65d79d6b37
+    tag: mcp-1.0.0-snapshot-82b48f2d27db
     pullPolicy: IfNotPresent
