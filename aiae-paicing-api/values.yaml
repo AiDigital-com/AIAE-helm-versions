@@ -11,18 +11,18 @@
 # They are pinned together because a release is only restorable as a complete
 # set, and the rollback workflow skips any candidate missing one of the four.
 image:
-  tag: "1.0.0-084d3cf2c7ee"
+  tag: "1.0.0-snapshot-ef76d9ad4efd"
   pullPolicy: IfNotPresent
 builder:
   image:
-    tag: "builder-1.0.0-084d3cf2c7ee"
+    tag: "builder-1.0.0-snapshot-ef76d9ad4efd"
     pullPolicy: IfNotPresent
 fetcher:
   image:
-    tag: "fetcher-1.0.0-084d3cf2c7ee"
+    tag: "fetcher-1.0.0-snapshot-ef76d9ad4efd"
     pullPolicy: IfNotPresent
 migrate:
   image:
-    tag: "migrate-1.0.0-084d3cf2c7ee"
+    tag: "migrate-1.0.0-snapshot-ef76d9ad4efd"
     pullPolicy: IfNotPresent
-deploymentRevision: "084d3cf2c7eeddcc5b8097625e8e100a20f6fa44-51356091069-1"
+deploymentRevision: "ef76d9ad4efd11b948c327f888024a3fdf7a031c-51365747705-1"
