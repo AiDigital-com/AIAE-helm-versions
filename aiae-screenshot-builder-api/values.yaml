@@ -1,4 +1,4 @@
 image:
   tag: "1.0.0-2d0ff7c7bb81"
   pullPolicy: IfNotPresent
-deploymentRevision: 2d0ff7c7bb811841adab96c2c13469b26ebab6ab-50862101616-1
+deploymentRevision: 2d0ff7c7bb811841adab96c2c13469b26ebab6ab-51359222310-1
